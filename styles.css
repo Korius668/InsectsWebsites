@@ -1,0 +1,23 @@
+.circle {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  position: "fixed";
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;   
+}
+
+.square {
+  position: absolute;
+  width: 60px;
+  height: 30px;
+  background-color: #3c56e7;
+  position: "fixed";
+  transform: translate(-50%, -50%);
+  left: 20px; 
+  top: -10px; 
+  transform-origin: 30px 60px; 
+}
